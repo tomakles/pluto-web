@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoCharli – Jednoduchá rodičovská kontrola pre iPhone</title>
+  <meta name="description" content="GoCharli vás krok za krokom prevedie nastavením rodičovskej kontroly na iPhone. Pre každé dieťa si vyberiete vlastné pravidlá.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="translations.js"></script>
+  <script defer src="language.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body id="hore">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l4 2"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8.5 2 3 8 1 12 6c4-5 10-3 10 2.5C22 14 15 18 12 21Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#hore"><img src="logo.png" width="48" height="48" alt="">GoCharli</a>
+    <nav id="links" aria-label="Hlavná navigácia">
+      <a href="#postup" data-text="setup">Prvé nastavenie</a><a href="#funkcie" data-text="features">Funkcie</a><a href="#otazky" data-text="faqNav">Časté otázky</a>
+    </nav>
+    <label class="language">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+      <span aria-hidden="true">SK</span>
+      <select aria-label="Jazyk">
+        <option value="sk" lang="sk">Slovenčina</option>
+        <option value="en" lang="en">English</option>
+        <option value="cs" lang="cs">Čeština</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="pl" lang="pl">Polski</option>
+      </select>
+    </label>
+    <a class="button small" href="#dostupnost"><svg><use href="#phone"/></svg><span data-text="availability">Dostupnosť</span></a>
+    <button class="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div>
+        <h1><span data-text="headline">Viac bezpečia.</span><br><span class="accent"><span data-text="tagline">Viac pokoja.</span><svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20Q170 -9 395 14Q191 7 4 24Z"/></svg></span></h1>
+        <p data-text="intro">Na nastavenie rodičovskej kontroly nemusíte byť odborník. GoCharli vám krok za krokom ukáže, čo na ktorom iPhone urobiť. Pre každé dieťa si nastavíte vlastné pravidlá.</p>
+        <div class="actions">
+          <a class="button" href="#postup"><span data-text="start">Ako začať</span> <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <button class="preview"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8.5v7l5.5-3.5Z"/></svg><span data-text="preview">Ukážka žiadosti</span></button>
+        </div>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <img src="rodina.webp" width="1080" height="1080" fetchpriority="high" alt="">
+        <svg class="doodles" viewBox="0 0 540 540">
+          <path d="M67 143l-31-13m46-11L61 89m43 22-4-38"/>
+          <path d="M436 111C391 38 448 32 451 74 494 5 526 85 436 111Z"/>
+          <path d="M426 132q48 3 68-28"/>
+        </svg>
+        <div class="notice"><i><svg><use href="#phone"/></svg></i><div><span data-text="setup">Prvé nastavenie</span><strong data-text="paired">Telefóny spojené ✓</strong></div></div>
+        <div class="shield"><svg viewBox="0 0 48 48"><path d="M24 4Q15 10 6 11c0 18 4 26 18 33 14-7 18-15 18-33Q33 10 24 4Z"/><path d="m16 23 6 6 11-12"/></svg></div>
+      </div>
+    </section>
+    <section class="wrap section steps" id="postup">
+      <div>
+        <h2 data-text="guide">Prvé nastavenie krok za krokom</h2>
+        <p data-text="guideIntro">Vezmite si svoj aj detský iPhone. GoCharli vám ukáže, čo je už hotové a čo nasleduje. Niektoré kroky môžete nechať na neskôr.</p>
+      </div>
+      <ol>
+        <li><h3 data-text="pair">Prepojte iPhony</h3><span data-text="pairText">Na svojom iPhone ťuknite na „Ukázať QR kód“. Potom ho nasnímajte fotoaparátom detského iPhonu.</span></li>
+        <li><h3 data-text="permission">Pokračujte na detskom iPhone</h3><span data-text="permissionText">Podľa pokynov povoľte Čas pred obrazovkou. Aplikácia vám ukáže, kedy sa vrátiť k svojmu telefónu.</span></li>
+        <li><h3 data-text="limit">Vyberte denný limit</h3><span data-text="limitText">Na svojom iPhone určíte, koľko času denne môže dieťa stráviť v aplikáciách. Limity pre jednotlivé hry môžete upraviť aj neskôr.</span></li>
+        <li><h3 data-text="siblings">Máte viac detí?</h3><span data-text="siblingsText">Ťuknite na „Pridať ďalšie dieťa“, zadajte jeho meno a prepojte jeho iPhone rovnakým spôsobom.</span></li>
+      </ol>
+    </section>
+    <section class="wrap section" id="funkcie">
+      <h2 data-text="benefits">S čím vám GoCharli pomôže?</h2>
+      <div class="cards">
+        <article><i><svg><use href="#sun"/></svg></i><h3 data-text="routine">Denný režim</h3><p data-text="routineText">V škole sú hry zamknuté, doma na ne zostane čas. Vyberiete aplikácie a nastavíte, kedy ich dieťa môže používať.</p></article>
+        <article><i><svg><use href="#clock"/></svg></i><h3 data-text="extra">Čas navyše</h3><p data-text="extraText">Chýba pár minút do konca hry? Dieťa vám pošle žiadosť a vy rozhodnete, či a na ako dlho čas predĺžite.</p></article>
+        <article><i><svg><use href="#heart"/></svg></i><h3 data-text="help">Prosba o pomoc</h3><p data-text="helpText">Keď sa dieťa necíti dobre, môže vám dať vedieť priamo v aplikácii. V odpovedi mu potvrdíte, že o tom už viete.</p></article>
+      </div>
+    </section>
+    <section class="wrap section faq" id="otazky">
+      <h2 data-text="faq">Časté otázky</h2>
+      <details><summary data-text="needs">Čo potrebujem na prvé nastavenie?</summary><p data-text="needsText">Pripravte si svoj iPhone a iPhone dieťaťa. Každé dieťa potrebuje vlastný účet iCloud. Ak dieťa ešte nie je vo vašej rodine Apple, na svojom iPhone otvorte Nastavenia, vyberte Rodina a pridajte ho.</p></details>
+      <details><summary data-text="rules">Môžem deťom nastaviť rôzne pravidlá?</summary><p data-text="rulesText">Áno. Napríklad mladšiemu dieťaťu môžete nastaviť pol hodiny na hry a staršiemu hodinu. Pravidlá pre obe deti upravíte na svojom iPhone.</p></details>
+      <details><summary data-text="languages">V ktorých jazykoch funguje GoCharli?</summary><p data-text="languagesText">GoCharli podporuje slovenčinu, angličtinu, češtinu, nemčinu, španielčinu a poľštinu. Jazyk si vyberiete v aplikácii alebo ho necháte nastavený podľa telefónu.</p></details>
+      <details id="dostupnost"><summary data-text="release">Kedy a na ktorých telefónoch bude GoCharli dostupné?</summary>
+        <p data-text="releaseText">GoCharli vyvíjame výhradne pre iPhone. Rodič aj dieťa potrebujú iPhone s iOS 17 alebo novším. Termín verejného vydania zatiaľ nemáme.</p></details>
+      <details><summary data-text="parents">Môžu sa zapojiť obaja rodičia?</summary><p data-text="parentsText">Áno. K detskému iPhonu sa môžu pripojiť dvaja rodičia. Druhého rodiča pozvete pomocou QR kódu.</p></details>
+      <details><summary data-text="privacy">Číta GoCharli správy môjho dieťaťa?</summary><p data-text="privacyText">GoCharli pri bežnom používaní automaticky nečíta súkromné konverzácie v iných aplikáciách.</p></details>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#hore"><img src="logo.png" width="40" height="40" alt="">GoCharli</a><a href="#hore" data-text="top">Späť hore ↑</a></footer>
+  <dialog aria-labelledby="title">
+    <form method="dialog"><button aria-label="Zavrieť">×</button></form>
+    <small data-text="demo">Ukážka pre rodiča</small>
+    <h2 id="title" data-text="request">Žiadosť o čas navyše</h2>
+    <div id="request">
+      <p data-text="question">Alex chce dohrať hru. Koľko času navyše povolíte?</p>
+      <div class="choices"><button>15 min</button><button>30 min</button><button>60 min</button></div>
+      <button id="deny" data-text="deny">Zamietnuť žiadosť</button>
+    </div>
+    <div id="answer" hidden><p role="status"></p><button class="button" data-text="retry">Skúsiť znova</button></div>
+  </dialog>
+</body>
+</html>
