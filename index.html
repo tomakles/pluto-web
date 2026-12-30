@@ -3,25 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GoCharli – Jednoduchá rodičovská kontrola pre iPhone</title>
-  <meta name="description" content="GoCharli vás krok za krokom prevedie nastavením rodičovskej kontroly na iPhone. Pre každé dieťa si vyberiete vlastné pravidlá.">
+  <title>Pluto – Jednoduchá rodičovská kontrola pre iPhone</title>
+  <meta name="description" content="Pluto vás krok za krokom prevedie nastavením rodičovskej kontroly na iPhone. Pre každé dieťa si vyberiete vlastné pravidlá.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pluto">
+  <meta property="og:title" content="Pluto – Viac bezpečia. Viac pokoja.">
+  <meta property="og:description" content="Pluto vás krok za krokom prevedie nastavením rodičovskej kontroly na iPhone. Pre každé dieťa si vyberiete vlastné pravidlá.">
+  <meta property="og:url" content="https://tomakles.github.io/pluto-web/">
+  <meta property="og:image" content="https://tomakles.github.io/pluto-web/nahlad.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="sk_SK">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="sk" href="https://tomakles.github.io/pluto-web/?lang=sk">
+  <link rel="alternate" hreflang="en" href="https://tomakles.github.io/pluto-web/?lang=en">
+  <link rel="alternate" hreflang="cs" href="https://tomakles.github.io/pluto-web/?lang=cs">
+  <link rel="alternate" hreflang="de" href="https://tomakles.github.io/pluto-web/?lang=de">
+  <link rel="alternate" hreflang="es" href="https://tomakles.github.io/pluto-web/?lang=es">
+  <link rel="alternate" hreflang="pl" href="https://tomakles.github.io/pluto-web/?lang=pl">
+  <link rel="alternate" hreflang="it" href="https://tomakles.github.io/pluto-web/?lang=it">
+  <link rel="alternate" hreflang="fr" href="https://tomakles.github.io/pluto-web/?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="https://tomakles.github.io/pluto-web/">
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css">
   <script defer src="translations.js"></script>
   <script defer src="language.js"></script>
   <script defer src="demo.js"></script>
+  <noscript><style>header { flex-wrap: wrap } nav { display: flex !important; flex-wrap: wrap } .menu,.language,.preview { display: none !important }</style></noscript>
 </head>
 <body id="hore">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l4 2"/></symbol>
     <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
     <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8.5 2 3 8 1 12 6c4-5 10-3 10 2.5C22 14 15 18 12 21Z"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4.3a4 4 0 0 1 0 7.4M18.5 15.5c2.3.9 3.5 2.7 3.5 5.5"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22C8 17.5 5 13.5 5 9.5a7 7 0 0 1 14 0c0 4-3 8-7 12.5Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3.5 21v-8M9 21V4m6 17V10m5.5 11V7"/></symbol>
+    <symbol id="keys" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="3"/><path d="M6 9.5h.01M10 9.5h.01M14 9.5h.01M18 9.5h.01M7.5 14.5h9"/></symbol>
+    <symbol id="guard" viewBox="0 0 24 24"><path d="M12 2C9.5 4 7 5 4 5.5 4 14 6 19 12 22c6-3 8-8 8-16.5C17 5 14.5 4 12 2Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="11" rx="3"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.5 3 6.2 6.8.9-5 4.7 1.3 6.7-6.1-3.3L5.9 21l1.3-6.7-5-4.7 6.800-.9Z"/></symbol>
+    <symbol id="fork" viewBox="0 0 24 24"><path d="M7 2v20M4 2v5a3 3 0 0 0 6 0V2m7 20V2c-3 1-4 5-4 11h4"/></symbol>
+    <symbol id="sign" viewBox="0 0 24 24"><path d="M3 20h18M4 15c4-1 8-11 5-12-3 0-3 12 0 12 2 0 3-5 4-5s0 4 1.5 4 1.5-3 3-3 .5 3 3.5 2"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
   </svg>
   <header class="wrap">
-    <a class="brand" href="#hore"><img src="logo.png" width="48" height="48" alt="">GoCharli</a>
+    <a class="brand" href="#hore"><img src="logo.png" width="48" height="48" alt="">Pluto</a>
     <nav id="links" aria-label="Hlavná navigácia">
-      <a href="#postup" data-text="setup">Prvé nastavenie</a><a href="#funkcie" data-text="features">Funkcie</a><a href="#otazky" data-text="faqNav">Časté otázky</a>
+      <a href="#funkcie" data-text="features">Funkcie</a><a href="guides.html" data-text="guides">Návody</a><a href="#cena" data-text="priceNav">Cena</a><a href="#otazky" data-text="faqNav">Časté otázky</a>
     </nav>
     <label class="language">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
@@ -33,6 +62,8 @@
         <option value="de" lang="de">Deutsch</option>
         <option value="es" lang="es">Español</option>
         <option value="pl" lang="pl">Polski</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="fr" lang="fr">Français</option>
       </select>
     </label>
     <a class="button small" href="#dostupnost"><svg><use href="#phone"/></svg><span data-text="availability">Dostupnosť</span></a>
@@ -42,14 +73,15 @@
     <section class="wrap hero">
       <div>
         <h1><span data-text="headline">Viac bezpečia.</span><br><span class="accent"><span data-text="tagline">Viac pokoja.</span><svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20Q170 -9 395 14Q191 7 4 24Z"/></svg></span></h1>
-        <p data-text="intro">Na nastavenie rodičovskej kontroly nemusíte byť odborník. GoCharli vám krok za krokom ukáže, čo na ktorom iPhone urobiť. Pre každé dieťa si nastavíte vlastné pravidlá.</p>
+        <p data-text="intro">Na nastavenie rodičovskej kontroly nemusíte byť odborník. Pluto vám krok za krokom ukáže, čo na ktorom iPhone urobiť. Pre každé dieťa si nastavíte vlastné pravidlá.</p>
         <div class="actions">
           <a class="button" href="#postup"><span data-text="start">Ako začať</span> <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
           <button class="preview"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8.5v7l5.5-3.5Z"/></svg><span data-text="preview">Ukážka žiadosti</span></button>
         </div>
+        <p class="soon" data-text="soon">Pluto ešte pripravujeme, v App Store zatiaľ nie je.</p>
       </div>
       <div class="scene" aria-hidden="true">
-        <img src="rodina.webp" width="1080" height="1080" fetchpriority="high" alt="">
+        <img src="rodina.webp" srcset="rodina-640.webp 640w, rodina.webp 1080w" sizes="(max-width: 800px) min(85vw, 460px), min(43vw, 557px)" width="1080" height="1080" fetchpriority="high" alt="">
         <svg class="doodles" viewBox="0 0 540 540">
           <path d="M67 143l-31-13m46-11L61 89m43 22-4-38"/>
           <path d="M436 111C391 38 448 32 451 74 494 5 526 85 436 111Z"/>
@@ -59,38 +91,85 @@
         <div class="shield"><svg viewBox="0 0 48 48"><path d="M24 4Q15 10 6 11c0 18 4 26 18 33 14-7 18-15 18-33Q33 10 24 4Z"/><path d="m16 23 6 6 11-12"/></svg></div>
       </div>
     </section>
+    <section class="wrap section look" id="vyzor">
+      <h2 data-text="look">Takto vyzerá Pluto</h2>
+      <p data-text="lookIntro">Rodič rozhoduje na jednej obrazovke. Dieťa vždy vie, čo práve platí.</p>
+      <div class="shots">
+        <figure><img src="shots/parent-sk.webp" data-shot="parent" width="520" height="1088" loading="lazy" alt=""><figcaption><h3 data-text="parentPhone">Telefón rodiča</h3><p data-text="shotParent">Povoliť, zakázať alebo vrátiť bežné pravidlá jedným ťuknutím.</p></figcaption></figure>
+        <figure><img src="shots/child-sk.webp" data-shot="child" width="520" height="1088" loading="lazy" alt=""><figcaption><h3 data-text="childPhone">Detský telefón</h3><p data-text="shotChild">Jedným ťuknutím zavolá rodičovi. Jedným požiada o pomoc.</p></figcaption></figure>
+        <figure><img src="shots/tasks-sk.webp" data-shot="tasks" width="520" height="1088" loading="lazy" alt=""><figcaption><h3 data-text="tasksPhone">Úlohy za odmenu</h3><p data-text="shotTasks">Uprace izbu a získa 15 minút navyše.</p></figcaption></figure>
+      </div>
+    </section>
     <section class="wrap section steps" id="postup">
       <div>
         <h2 data-text="guide">Prvé nastavenie krok za krokom</h2>
-        <p data-text="guideIntro">Vezmite si svoj aj detský iPhone. GoCharli vám ukáže, čo je už hotové a čo nasleduje. Niektoré kroky môžete nechať na neskôr.</p>
+        <p data-text="guideIntro">Vezmite si svoj aj detský iPhone. Pluto vám ukáže, čo je už hotové a čo nasleduje. Niektoré kroky môžete nechať na neskôr.</p>
+        <a class="button" href="guides.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8.5v7l5.5-3.5Z"/></svg><span data-text="showGuides">Pozrieť návody</span></a>
       </div>
       <ol>
-        <li><h3 data-text="pair">Prepojte iPhony</h3><span data-text="pairText">Na svojom iPhone ťuknite na „Ukázať QR kód“. Potom ho nasnímajte fotoaparátom detského iPhonu.</span></li>
-        <li><h3 data-text="permission">Pokračujte na detskom iPhone</h3><span data-text="permissionText">Podľa pokynov povoľte Čas pred obrazovkou. Aplikácia vám ukáže, kedy sa vrátiť k svojmu telefónu.</span></li>
-        <li><h3 data-text="limit">Vyberte denný limit</h3><span data-text="limitText">Na svojom iPhone určíte, koľko času denne môže dieťa stráviť v aplikáciách. Limity pre jednotlivé hry môžete upraviť aj neskôr.</span></li>
+        <li><h3 data-text="pair">Prepojte iPhony</h3><span data-text="pairText">Pluto sťahujete len vy. Na svojom iPhone ukážte QR kód, nasnímajte ho fotoaparátom detského iPhonu a ťuknite na Získať.</span></li>
+        <li><h3 data-text="permission">Dokončite detský iPhone</h3><span data-text="permissionText">Podľa pokynov povoľte Čas pred obrazovkou, vyberte rodičov z kontaktov a ak chcete, zapnite mapu a klávesnicu.</span></li>
+        <li><h3 data-text="limit">Nastavte PIN a denný režim</h3><span data-text="limitText">Na svojom iPhone si zvolíte PIN rodiča, čas na deň a hodiny školy a spánku. Všetko môžete neskôr zmeniť.</span></li>
         <li><h3 data-text="siblings">Máte viac detí?</h3><span data-text="siblingsText">Ťuknite na „Pridať ďalšie dieťa“, zadajte jeho meno a prepojte jeho iPhone rovnakým spôsobom.</span></li>
       </ol>
     </section>
     <section class="wrap section" id="funkcie">
-      <h2 data-text="benefits">S čím vám GoCharli pomôže?</h2>
+      <h2 data-text="benefits">S čím vám Pluto pomôže?</h2>
       <div class="cards">
-        <article><i><svg><use href="#sun"/></svg></i><h3 data-text="routine">Denný režim</h3><p data-text="routineText">V škole sú hry zamknuté, doma na ne zostane čas. Vyberiete aplikácie a nastavíte, kedy ich dieťa môže používať.</p></article>
-        <article><i><svg><use href="#clock"/></svg></i><h3 data-text="extra">Čas navyše</h3><p data-text="extraText">Chýba pár minút do konca hry? Dieťa vám pošle žiadosť a vy rozhodnete, či a na ako dlho čas predĺžite.</p></article>
-        <article><i><svg><use href="#heart"/></svg></i><h3 data-text="help">Prosba o pomoc</h3><p data-text="helpText">Keď sa dieťa necíti dobre, môže vám dať vedieť priamo v aplikácii. V odpovedi mu potvrdíte, že o tom už viete.</p></article>
+        <article><i><svg aria-hidden="true"><use href="#lock"/></svg></i><h3 data-text="ban">Zákaz mobilu</h3><p data-text="banText">Jedno ťuknutie a aplikácie sa zamknú. Dieťa vám môže ďalej volať a používať Apple Mapy. Ide to aj z Ovládacieho centra, bez otvorenia aplikácie.</p><a href="guides.html#ban" data-text="showMe">Ukáž mi ako</a></article>
+        <article><i><svg aria-hidden="true"><use href="#sun"/></svg></i><h3 data-text="routine">Denný režim</h3><p data-text="routineText">V škole a v noci sú hry zamknuté, doma na ne zostane čas. Víkend môže mať vlastný limit a cez prázdniny školu vypnete.</p><a href="guides.html#day" data-text="showMe">Ukáž mi ako</a></article>
+        <article><i><svg aria-hidden="true"><use href="#clock"/></svg></i><h3 data-text="extra">Čas navyše</h3><p data-text="extraText">Chýba pár minút do konca hry? Dieťa požiada o čas a vy odpoviete aj priamo z upozornenia.</p><a href="guides.html#request" data-text="showMe">Ukáž mi ako</a></article>
       </div>
+      <h2 data-text="together">Dohoda namiesto hádok</h2>
+      <div class="cards">
+        <article><i><svg aria-hidden="true"><use href="#star"/></svg></i><h3 data-text="jobs">Úlohy za odmenu</h3><p data-text="jobsText">Dieťa uprace izbu, vy to schválite a získa 15 minút navyše. Úlohu môže aj samo navrhnúť. Minúty platia aj počas zákazu.</p><a href="guides.html#jobs" data-text="showMe">Ukáž mi ako</a></article>
+        <article><i><svg aria-hidden="true"><use href="#fork"/></svg></i><h3 data-text="meal">Večera bez mobilov</h3><p data-text="mealText">Jedným ťuknutím odložia mobily všetky deti na 30 alebo 60 minút. Potom sa bežné pravidlá samy vrátia.</p></article>
+        <article><i><svg aria-hidden="true"><use href="#sign"/></svg></i><h3 data-text="agreement">Rodinná dohoda</h3><p data-text="agreementText">Spolu vyberiete, čo bude doma platiť, aj pre rodičov. Pluto z toho spraví plagát na chladničku.</p><a href="guides.html#agreement" data-text="showMe">Ukáž mi ako</a></article>
+      </div>
+      <h2 data-text="family">Viac detí, jedna aplikácia</h2>
+      <div class="cards">
+        <article><i><svg aria-hidden="true"><use href="#people"/></svg></i><h3 data-text="own">Každé dieťa po svojom</h3><p data-text="ownText">Každé dieťa má svoje meno, farbu, pravidlá a hlásenia. Medzi deťmi prepnete jedným ťuknutím.</p></article>
+        <article><i><svg aria-hidden="true"><use href="#pin"/></svg></i><h3 data-text="map">Mapa všetkých detí</h3><p data-text="mapText">So zapnutou polohou vidíte všetky deti na jednej mape. Kým sa na ňu pozeráte, poloha vybraného dieťaťa sa priebežne obnovuje. Dieťa vidí, že polohu zdieľa.</p></article>
+        <article><i><svg aria-hidden="true"><use href="#bars"/></svg></i><h3 data-text="today">Dnes na mobile</h3><p data-text="todayText">Pri každom dieťati vidíte, koľko času dnes strávilo v aplikáciách a na weboch. Údaje ukazuje Čas pred obrazovkou od Apple.</p></article>
+      </div>
+      <h2 data-text="protection">Ochrana, o ktorej dieťa vie</h2>
+      <div class="cards">
+        <article><i><svg aria-hidden="true"><use href="#heart"/></svg></i><h3 data-text="help">Prosba o pomoc</h3><p data-text="helpText">Keď sa dieťa necíti dobre, môže vám dať vedieť priamo v aplikácii. V odpovedi mu potvrdíte, že o tom už viete.</p><a href="guides.html#help" data-text="showMe">Ukáž mi ako</a></article>
+        <article><i><svg aria-hidden="true"><use href="#guard"/></svg></i><h3 data-text="check">Kontrola obrazovky</h3><p data-text="checkText">Dieťa ju spustí a Pluto hľadá v texte na obrazovke nebezpečné správy. Dieťa hneď varuje a vám povie len druh rizika a čas.</p><a href="guides.html#chats" data-text="showMe">Ukáž mi ako</a></article>
+        <article><i><svg aria-hidden="true"><use href="#keys"/></svg></i><h3 data-text="keyboard">Klávesnica Pluto</h3><p data-text="keyboardText">Upozorní dieťa skôr, než odošle heslo, adresu alebo intímny text. Čo píše, nevidíte. Keď pribudne iná klávesnica, väčšina aplikácií sa zamkne a Pluto dieťaťu ukáže, čo má urobiť.</p><a href="guides.html#keyboard" data-text="showMe">Ukáž mi ako</a></article>
+      </div>
+    </section>
+    <section class="wrap section price" id="cena">
+      <h2 data-text="price">Jedna cena pre celú rodinu</h2>
+      <p data-text="priceText">Všetky deti, obaja rodičia a všetky funkcie v jednom predplatnom. Prvých 14 dní je zadarmo.</p>
+      <dl>
+        <div><dt data-text="yearly">Ročne</dt><dd data-text="yearlyPrice">39,99 €</dd></div>
+        <div><dt data-text="monthly">Mesačne</dt><dd data-text="monthlyPrice">5,99 €</dd></div>
+      </dl>
+      <p data-text="priceNote">Toto sú plánované ceny pre eurozónu. Cena závisí od krajiny a pred nákupom ju uvidíte v App Store.</p>
+      <p data-text="cancel">Predplatné zrušíte v Nastaveniach iPhonu: ťuknite na svoje meno, potom na Predplatné a Pluto. Ak ho zrušíte aspoň deň pred koncom 14 dní zadarmo, nezaplatíte nič.</p>
     </section>
     <section class="wrap section faq" id="otazky">
       <h2 data-text="faq">Časté otázky</h2>
       <details><summary data-text="needs">Čo potrebujem na prvé nastavenie?</summary><p data-text="needsText">Pripravte si svoj iPhone a iPhone dieťaťa. Každé dieťa potrebuje vlastný účet iCloud. Ak dieťa ešte nie je vo vašej rodine Apple, na svojom iPhone otvorte Nastavenia, vyberte Rodina a pridajte ho.</p></details>
-      <details><summary data-text="rules">Môžem deťom nastaviť rôzne pravidlá?</summary><p data-text="rulesText">Áno. Napríklad mladšiemu dieťaťu môžete nastaviť pol hodiny na hry a staršiemu hodinu. Pravidlá pre obe deti upravíte na svojom iPhone.</p></details>
-      <details><summary data-text="languages">V ktorých jazykoch funguje GoCharli?</summary><p data-text="languagesText">GoCharli podporuje slovenčinu, angličtinu, češtinu, nemčinu, španielčinu a poľštinu. Jazyk si vyberiete v aplikácii alebo ho necháte nastavený podľa telefónu.</p></details>
-      <details id="dostupnost"><summary data-text="release">Kedy a na ktorých telefónoch bude GoCharli dostupné?</summary>
-        <p data-text="releaseText">GoCharli vyvíjame výhradne pre iPhone. Rodič aj dieťa potrebujú iPhone s iOS 17 alebo novším. Termín verejného vydania zatiaľ nemáme.</p></details>
+      <details><summary data-text="rules">Môžem deťom nastaviť rôzne pravidlá?</summary><p data-text="rulesText">Áno. Napríklad mladšiemu dieťaťu môžete nastaviť pol hodiny na hry a staršiemu hodinu. Skryť môžete aj aplikácie, ktoré sú v App Store určené starším deťom. Všetko upravíte na svojom iPhone.</p></details>
+      <details><summary data-text="during">Čo môže dieťa počas zákazu?</summary><p data-text="duringText">Zavolať rodičom a ľuďom, ktorých pridáte, prijať hovor od kohokoľvek a používať Apple Mapy. Použiť môže aj získané minúty. V škole, v noci a pri večeri bez mobilov však počkajú.</p></details>
+      <details><summary data-text="bypass">Môže dieťa ochranu vypnúť?</summary><p data-text="bypassText">Časť pre rodičov na iPhone dieťaťa zamyká váš PIN a kým platí váš súhlas, iOS dieťaťu nedovolí Pluto vymazať. Keď pribudne iná klávesnica, väčšina aplikácií sa zamkne, kým ju dieťa nevymaže. Toto pravidlo môžete vypnúť.</p></details>
+      <details><summary data-text="languages">V ktorých jazykoch funguje Pluto?</summary><p data-text="languagesText">Pluto podporuje slovenčinu, angličtinu, češtinu, nemčinu, španielčinu, poľštinu, taliančinu, francúzštinu, holandčinu, švédčinu, dánčinu a nórčinu. V týchto jazykoch hľadá aj nebezpečné správy. Niektorú však môže prehliadnuť.</p></details>
+      <details id="dostupnost"><summary data-text="release">Kedy a na ktorých telefónoch bude Pluto dostupné?</summary>
+        <p data-text="releaseText">Pluto vyvíjame výhradne pre iPhone a iPad. Rodič aj dieťa potrebujú iOS alebo iPadOS 18 alebo novší. V EÚ sa s iOS 26.4 alebo novším zoznam aplikácií dieťaťa načíta sám. Inde aplikácie vyberiete na iPhone dieťaťa. Termín verejného vydania zatiaľ nemáme.</p></details>
       <details><summary data-text="parents">Môžu sa zapojiť obaja rodičia?</summary><p data-text="parentsText">Áno. K detskému iPhonu sa môžu pripojiť dvaja rodičia. Druhého rodiča pozvete pomocou QR kódu.</p></details>
-      <details><summary data-text="privacy">Číta GoCharli správy môjho dieťaťa?</summary><p data-text="privacyText">GoCharli pri bežnom používaní automaticky nečíta súkromné konverzácie v iných aplikáciách.</p></details>
+      <details><summary data-text="privacy">Číta Pluto správy môjho dieťaťa?</summary><p data-text="privacyText">Správy, ktoré si dieťa píše v iných aplikáciách, sa k vám ani k nám nedostanú. Keď dieťa spustí kontrolu obrazovky, Pluto priamo v jeho iPhone hľadá v texte nebezpečné správy. Vy sa dozviete iba druh rizika a čas. Ak chcete, väčšina aplikácií môže ostať zamknutá, kým kontrola nebeží. Kontrola potrebuje iOS 27.</p></details>
+      <details><summary data-text="childKnows">Vie dieťa, čo o ňom vidím?</summary><p data-text="childKnowsText">Áno. V aplikácii si kedykoľvek otvorí Súkromie a pozrie sa, čo vidíte a čo ostáva iba v jeho telefóne. Vidí aj to, že je zapnuté zdieľanie polohy.</p></details>
+      <details><summary data-text="limits">Čo Pluto nedokáže?</summary><p data-text="limitsText">Nezachytí všetko. Kontrola obrazovky môže prehliadnuť aj vážnu správu a funguje, iba kým sa obrazovka zdieľa. iOS nedovolí našu klávesnicu vynútiť, preto vieme iba zistiť, že pribudla iná. A rozhovor s dieťaťom nenahradí žiadna aplikácia.</p></details>
+      <details><summary data-text="ended">Čo sa stane, keď predplatné skončí?</summary><p data-text="endedText">Telefón dieťaťa sa odomkne a vaše nastavenia ostanú uložené. Volanie rodičom, prosba o pomoc aj zmazanie údajov budú ďalej fungovať bez platenia.</p></details>
     </section>
   </main>
-  <footer class="wrap"><a class="brand" href="#hore"><img src="logo.png" width="40" height="40" alt="">GoCharli</a><a href="#hore" data-text="top">Späť hore ↑</a></footer>
+  <footer class="wrap">
+    <a class="brand" href="#hore"><img src="logo.png" width="40" height="40" alt="">Pluto</a>
+    <a href="guides.html" data-text="guides">Návody</a>
+    <a href="#hore" data-text="top">Späť hore ↑</a>
+  </footer>
   <dialog aria-labelledby="title">
     <form method="dialog"><button aria-label="Zavrieť">×</button></form>
     <small data-text="demo">Ukážka pre rodiča</small>
