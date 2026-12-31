@@ -22,12 +22,12 @@ const translations = {
     "pairText": "Only you download Pluto. Show the QR code on your iPhone, scan it with the camera on your child’s iPhone and tap Get.",
     "permission": "Finish your child’s iPhone",
     "permissionText": "Follow the prompts to allow Screen Time, choose the parents from the contacts and, if you like, turn on the map and the keyboard.",
-    "limit": "Set your PIN and daily routine",
+    "limit": "Set your PIN and normal mode",
     "limitText": "Back on your iPhone, choose a parent PIN, the daily time, and the school and sleep hours. You can change it all later.",
     "siblings": "More than one child?",
     "siblingsText": "Choose the option to add another child, enter their name and link their iPhone the same way.",
     "benefits": "How can Pluto help?",
-    "routine": "Daily routine",
+    "routine": "Normal mode",
     "routineText": "Games stay locked at school and at night, with time to play at home. Weekends can have their own limit, and on holidays you switch school off.",
     "extra": "Extra time",
     "extraText": "A few minutes short of finishing a game? Your child asks for more time, and you can answer right from the notification.",
@@ -73,7 +73,7 @@ const translations = {
     "yearlyPrice": "€39.99",
     "monthly": "Monthly",
     "monthlyPrice": "€5.99",
-    "priceNote": "These are the planned prices for the euro area. In the US we plan $49.99 a year or $6.99 a month, plus tax. The price depends on your country, and the App Store shows it before you buy.",
+    "priceNote": "These are the planned prices for the euro area. In the US we plan $34.99 a year or $4.99 a month, plus tax. The price depends on your country, and the App Store shows it before you buy.",
     "cancel": "To cancel, open Settings on your iPhone, tap your name, then Subscriptions and Pluto. If you cancel at least a day before the 14 free days end, you pay nothing.",
     "childKnows": "Does my child know what I can see?",
     "childKnowsText": "Yes. Your child can open Privacy in the app at any time and see what you see and what stays only on their phone. They can also see when location sharing is on.",
@@ -111,7 +111,7 @@ const translations = {
     "during": "What can my child do while the phone is blocked?",
     "duringText": "Call their parents and people you add, take calls from anyone and use Apple Maps. They can also use the minutes they earned. At school, at night and during dinner without phones, those minutes wait. Emergency calls still work on iPhone: hold the side button and a volume button together, then slide SOS.",
     "bypass": "Can my child switch Pluto off?",
-    "bypassText": "The parents’ section on your child’s iPhone is locked with your PIN, and iOS doesn’t let your child delete Pluto while your approval is in place. If another keyboard is added, most apps lock until your child removes it. You can turn that rule off. No app can fully prevent children from getting around the rules."
+    "bypassText": "The parents’ section on your child’s iPhone is locked with your PIN. Deleting apps is locked too. If you allow it for 5 minutes, Pluto can be deleted as well. If another keyboard is added, most apps lock until your child removes it. You can turn that rule off. No app can fully prevent children from getting around the rules."
   },
   "cs": {
     "title": "Jednoduchá rodičovská kontrola pro iPhone",
@@ -136,12 +136,12 @@ const translations = {
     "pairText": "Pluto stahujete jen vy. Na svém iPhonu zobrazte QR kód, naskenujte ho fotoaparátem dětského iPhonu a klepněte na Získat.",
     "permission": "Dokončete iPhone dítěte",
     "permissionText": "Podle pokynů povolte Čas u obrazovky, vyberte rodiče z kontaktů, a pokud chcete, zapněte mapu a klávesnici.",
-    "limit": "Nastavte PIN a denní režim",
+    "limit": "Nastavte PIN a běžný režim",
     "limitText": "Na svém iPhonu si zvolíte PIN rodiče, čas na den a hodiny školy a spánku. Všechno můžete později změnit.",
     "siblings": "Máte více dětí?",
     "siblingsText": "Zvolte možnost přidat další dítě, zadejte jeho jméno a stejným způsobem připojte jeho iPhone.",
     "benefits": "S čím vám Pluto pomůže?",
-    "routine": "Denní režim",
+    "routine": "Běžný režim",
     "routineText": "Ve škole a v noci jsou hry zamčené, doma na ně zbude čas. Víkend může mít vlastní limit a o prázdninách školu vypnete.",
     "extra": "Čas navíc",
     "extraText": "Chybí pár minut do konce hry? Dítě požádá o čas a vy odpovíte klidně přímo z oznámení.",
@@ -225,7 +225,7 @@ const translations = {
     "during": "Co může dítě během zákazu?",
     "duringText": "Zavolat rodičům a lidem, které přidáte, přijmout hovor od kohokoli a používat Apple Mapy. Použít může i získané minuty. Ve škole, v noci a při večeři bez mobilů ale počkají. Na tísňovou linku se z iPhonu dovolá i tehdy: podrží naráz boční tlačítko a hlasitost a přetáhne SOS.",
     "bypass": "Může dítě Pluto vypnout?",
-    "bypassText": "Část pro rodiče na iPhonu dítěte zamyká váš PIN a dokud platí váš souhlas, iOS dítěti nedovolí Pluto smazat. Když přibude jiná klávesnice, většina aplikací se zamkne, dokud ji dítě nesmaže. Toto pravidlo můžete vypnout. Úplně zabránit obcházení pravidel neumí žádná aplikace."
+    "bypassText": "Část pro rodiče na iPhonu dítěte zamyká váš PIN. Zamčené je i mazání aplikací. Když ho na 5 minut povolíte, dá se smazat i Pluto. Když přibude jiná klávesnice, většina aplikací se zamkne, dokud ji dítě nesmaže. Toto pravidlo můžete vypnout. Úplně zabránit obcházení pravidel neumí žádná aplikace."
   },
   "de": {
     "title": "Einfache Kindersicherung fürs iPhone",
@@ -250,12 +250,12 @@ const translations = {
     "pairText": "Nur Sie laden Pluto. Zeigen Sie den QR-Code auf Ihrem iPhone, scannen Sie ihn mit der Kamera auf dem iPhone Ihres Kindes und tippen Sie auf „Laden“.",
     "permission": "iPhone des Kindes fertigstellen",
     "permissionText": "Folgen Sie den Hinweisen: Bildschirmzeit erlauben, Eltern aus den Kontakten wählen und auf Wunsch Karte und Tastatur einschalten.",
-    "limit": "PIN und Tagesablauf festlegen",
+    "limit": "PIN und normalen Modus festlegen",
     "limitText": "Auf Ihrem iPhone wählen Sie die Eltern-PIN, die tägliche Zeit sowie Schul- und Schlafenszeiten. Alles lässt sich später ändern.",
     "siblings": "Mehrere Kinder?",
     "siblingsText": "Wählen Sie die Option zum Hinzufügen eines weiteren Kindes. Geben Sie den Namen ein und verbinden Sie das iPhone wie zuvor.",
     "benefits": "Wie hilft Ihnen Pluto?",
-    "routine": "Tagesablauf",
+    "routine": "Normaler Modus",
     "routineText": "In der Schule und nachts bleiben Spiele gesperrt, zu Hause ist Zeit dafür. Das Wochenende kann ein eigenes Limit haben, und in den Ferien schalten Sie die Schule aus.",
     "extra": "Mehr Zeit",
     "extraText": "Fehlen nur noch ein paar Minuten bis zum Spielende? Ihr Kind bittet um mehr Zeit, und Sie antworten direkt in der Mitteilung.",
@@ -339,7 +339,7 @@ const translations = {
     "during": "Was kann mein Kind während einer Sperre tun?",
     "duringText": "Die Eltern und von Ihnen hinzugefügte Personen anrufen, Anrufe von allen annehmen und Apple Karten nutzen. Verdiente Minuten kann es ebenfalls nutzen. In der Schule, nachts und beim Abendessen ohne Handy warten sie. Der Notruf geht am iPhone auch dann: Seitentaste und Lautstärketaste gleichzeitig gedrückt halten und SOS schieben.",
     "bypass": "Kann mein Kind Pluto ausschalten?",
-    "bypassText": "Der Elternbereich auf dem iPhone Ihres Kindes ist mit Ihrer PIN gesperrt. Solange Ihre Zustimmung gilt, lässt iOS Ihr Kind Pluto nicht löschen. Kommt eine andere Tastatur hinzu, werden die meisten Apps gesperrt, bis Ihr Kind sie entfernt. Diese Regel können Sie ausschalten. Ganz verhindern, dass Regeln umgangen werden, kann keine App."
+    "bypassText": "Der Elternbereich auf dem iPhone Ihres Kindes ist mit Ihrer PIN gesperrt. Auch das Löschen von Apps ist gesperrt. Wenn Sie es für 5 Minuten erlauben, lässt sich auch Pluto löschen. Kommt eine andere Tastatur hinzu, werden die meisten Apps gesperrt, bis Ihr Kind sie entfernt. Diese Regel können Sie ausschalten. Ganz verhindern, dass Regeln umgangen werden, kann keine App."
   },
   "es": {
     "title": "Control parental sencillo para iPhone",
@@ -364,12 +364,12 @@ const translations = {
     "pairText": "Solo tú descargas Pluto. Muestra el código QR en tu iPhone, escanéalo con la cámara del iPhone de tu hijo y toca Obtener.",
     "permission": "Termina el iPhone de tu hijo",
     "permissionText": "Sigue las indicaciones para permitir Tiempo de uso, elegir a los padres en los contactos y, si quieres, activar el mapa y el teclado.",
-    "limit": "Elige el PIN y la rutina diaria",
+    "limit": "Elige el PIN y el modo normal",
     "limitText": "En tu iPhone eliges un PIN para padres, el tiempo diario y las horas de clase y de sueño. Podrás cambiarlo todo más adelante.",
     "siblings": "¿Tienes más hijos?",
     "siblingsText": "Selecciona la opción para añadir otro hijo, escribe su nombre y vincula su iPhone de la misma manera.",
     "benefits": "¿Cómo te ayuda Pluto?",
-    "routine": "Rutina diaria",
+    "routine": "Modo normal",
     "routineText": "Los juegos se bloquean en clase y por la noche, y en casa queda tiempo para jugar. El fin de semana puede tener su propio límite y en vacaciones desactivas las clases.",
     "extra": "Tiempo extra",
     "extraText": "¿Faltan unos minutos para terminar la partida? Tu hijo te pide más tiempo y puedes responder desde la propia notificación.",
@@ -453,7 +453,7 @@ const translations = {
     "during": "¿Qué puede hacer mi hijo con el móvil bloqueado?",
     "duringText": "Llamar a sus padres y a las personas que añadas, recibir llamadas de cualquiera y usar Mapas de Apple. También puede usar los minutos ganados. En clase, por la noche y en la cena sin móviles, esos minutos esperan. Las llamadas de emergencia siguen funcionando en el iPhone: mantiene pulsados a la vez el botón lateral y uno de volumen y desliza SOS.",
     "bypass": "¿Puede mi hijo desactivar Pluto?",
-    "bypassText": "Tu PIN bloquea la sección para padres en el iPhone de tu hijo y, mientras tu autorización siga activa, iOS no le deja borrar Pluto. Si aparece otro teclado, la mayoría de las apps se bloquean hasta que tu hijo lo elimine. Puedes desactivar esa regla. Ninguna app puede impedir del todo que se esquiven las reglas."
+    "bypassText": "Tu PIN bloquea la sección para padres en el iPhone de tu hijo. Borrar apps también está bloqueado. Si lo permites durante 5 minutos, también se puede borrar Pluto. Si aparece otro teclado, la mayoría de las apps se bloquean hasta que tu hijo lo elimine. Puedes desactivar esa regla. Ninguna app puede impedir del todo que se esquiven las reglas."
   },
   "pl": {
     "title": "Prosta kontrola rodzicielska na iPhonie",
@@ -478,12 +478,12 @@ const translations = {
     "pairText": "Pluto pobierasz tylko Ty. Pokaż kod QR na swoim iPhonie, zeskanuj go aparatem iPhone’a dziecka i stuknij Pobierz.",
     "permission": "Dokończ na iPhonie dziecka",
     "permissionText": "Zgodnie ze wskazówkami zezwól na Czas przed ekranem, wybierz rodziców z kontaktów i, jeśli chcesz, włącz mapę i klawiaturę.",
-    "limit": "Ustaw PIN i plan dnia",
+    "limit": "Ustaw PIN i zwykły tryb",
     "limitText": "Na swoim iPhonie wybierasz PIN rodzica, czas na dzień oraz godziny szkoły i snu. Wszystko możesz później zmienić.",
     "siblings": "Masz więcej dzieci?",
     "siblingsText": "Wybierz opcję dodania kolejnego dziecka, wpisz jego imię i w ten sam sposób połącz jego iPhone’a.",
     "benefits": "W czym pomoże Ci Pluto?",
-    "routine": "Plan dnia",
+    "routine": "Zwykły tryb",
     "routineText": "W szkole i w nocy gry są zablokowane, a w domu zostaje na nie czas. Weekend może mieć własny limit, a w ferie i wakacje wyłączysz szkołę.",
     "extra": "Dodatkowy czas",
     "extraText": "Brakuje kilku minut do końca gry? Dziecko prosi o więcej czasu, a Ty odpowiadasz prosto z powiadomienia.",
@@ -567,7 +567,7 @@ const translations = {
     "during": "Co dziecko może robić podczas blokady?",
     "duringText": "Dzwonić do rodziców i osób, które dodasz, odbierać połączenia od każdego i używać Map Apple. Może też wykorzystać zdobyte minuty. W szkole, w nocy i podczas kolacji bez telefonów te minuty czekają. Na numer alarmowy z iPhone’a dodzwoni się także wtedy: przytrzyma razem przycisk boczny i głośności, a potem przesunie SOS.",
     "bypass": "Czy dziecko może wyłączyć Pluto?",
-    "bypassText": "Część dla rodziców na iPhonie dziecka blokuje Twój PIN, a dopóki obowiązuje Twoja zgoda, iOS nie pozwoli dziecku usunąć Pluto. Gdy pojawi się inna klawiatura, większość aplikacji się zablokuje, dopóki dziecko jej nie usunie. Tę zasadę możesz wyłączyć. Żadna aplikacja nie zapobiegnie w pełni obchodzeniu zasad."
+    "bypassText": "Część dla rodziców na iPhonie dziecka blokuje Twój PIN. Usuwanie aplikacji też jest zablokowane. Gdy zezwolisz na nie na 5 minut, można usunąć także Pluto. Gdy pojawi się inna klawiatura, większość aplikacji się zablokuje, dopóki dziecko jej nie usunie. Tę zasadę możesz wyłączyć. Żadna aplikacja nie zapobiegnie w pełni obchodzeniu zasad."
   },
   "it": {
     "title": "Controllo parentale semplice per iPhone",
@@ -592,12 +592,12 @@ const translations = {
     "pairText": "Pluto lo scarichi solo tu. Mostra il codice QR sul tuo iPhone, inquadralo con la fotocamera dell’iPhone di tuo figlio e tocca Ottieni.",
     "permission": "Completa l’iPhone di tuo figlio",
     "permissionText": "Segui le indicazioni per consentire “Tempo di utilizzo”, scegliere i genitori dai contatti e, se vuoi, attivare la mappa e la tastiera.",
-    "limit": "Scegli il PIN e la giornata",
+    "limit": "Scegli il PIN e la modalità normale",
     "limitText": "Sul tuo iPhone scegli il PIN del genitore, il tempo al giorno e gli orari di scuola e sonno. Puoi cambiare tutto in seguito.",
     "siblings": "Hai più figli?",
     "siblingsText": "Tocca “Aggiungi un altro bambino”, scrivi il suo nome e collega il suo iPhone allo stesso modo.",
     "benefits": "Come ti aiuta Pluto?",
-    "routine": "Ritmo della giornata",
+    "routine": "Modalità normale",
     "routineText": "A scuola e di notte i giochi restano bloccati, a casa c’è tempo per giocare. Il fine settimana può avere un limite tutto suo e durante le vacanze disattivi la scuola.",
     "extra": "Tempo extra",
     "extraText": "Mancano pochi minuti alla fine della partita? Tuo figlio chiede più tempo e tu puoi rispondere direttamente dalla notifica.",
@@ -681,7 +681,7 @@ const translations = {
     "during": "Che cosa può fare mio figlio durante il blocco?",
     "duringText": "Chiamare i genitori e le persone che aggiungi, ricevere chiamate da chiunque e usare Mappe di Apple. Può anche usare i minuti guadagnati. A scuola, di notte e durante la cena senza telefoni quei minuti aspettano. Dall’iPhone può chiamare i soccorsi anche allora: tiene premuti insieme il tasto laterale e uno del volume, poi scorre SOS.",
     "bypass": "Mio figlio può disattivare Pluto?",
-    "bypassText": "La sezione per i genitori sull’iPhone di tuo figlio è bloccata dal tuo PIN e, finché la tua autorizzazione è attiva, iOS non gli permette di eliminare Pluto. Se compare un’altra tastiera, la maggior parte delle app si blocca finché tuo figlio non la rimuove. Puoi disattivare questa regola. Nessuna app può impedire del tutto di aggirare le regole."
+    "bypassText": "La sezione per i genitori sull’iPhone di tuo figlio è bloccata dal tuo PIN. Anche l’eliminazione delle app è bloccata. Se la consenti per 5 minuti, si può eliminare anche Pluto. Se compare un’altra tastiera, la maggior parte delle app si blocca finché tuo figlio non la rimuove. Puoi disattivare questa regola. Nessuna app può impedire del tutto di aggirare le regole."
   },
   "fr": {
     "title": "Contrôle parental simple pour iPhone",
@@ -706,12 +706,12 @@ const translations = {
     "pairText": "Vous seul téléchargez Pluto. Affichez le code QR sur votre iPhone, scannez-le avec l’appareil photo de l’iPhone de votre enfant et touchez Obtenir.",
     "permission": "Terminez l’iPhone de votre enfant",
     "permissionText": "Suivez les indications pour autoriser Temps d’écran, choisir les parents dans les contacts et, si vous le souhaitez, activer la carte et le clavier.",
-    "limit": "Choisissez le code PIN et le rythme",
+    "limit": "Choisissez le code PIN et le mode normal",
     "limitText": "Sur votre iPhone, choisissez un code PIN parental, le temps par jour et les heures d’école et de sommeil. Vous pourrez tout modifier plus tard.",
     "siblings": "Vous avez plusieurs enfants ?",
     "siblingsText": "Touchez « Ajouter un autre enfant », saisissez son prénom et connectez son iPhone de la même façon.",
     "benefits": "Comment Pluto vous aide-t-il ?",
-    "routine": "Rythme de la journée",
+    "routine": "Mode normal",
     "routineText": "À l’école et la nuit, les jeux restent bloqués ; à la maison, il reste du temps pour jouer. Le week-end peut avoir sa propre limite et, pendant les vacances, vous désactivez l’école.",
     "extra": "Temps en plus",
     "extraText": "Il manque quelques minutes pour finir la partie ? Votre enfant demande plus de temps et vous pouvez répondre directement depuis la notification.",
@@ -795,6 +795,6 @@ const translations = {
     "during": "Que peut faire mon enfant pendant un blocage ?",
     "duringText": "Appeler ses parents et les personnes que vous ajoutez, recevoir des appels de tout le monde et utiliser Plans d’Apple. Il peut aussi utiliser ses minutes gagnées. À l’école, la nuit et pendant le dîner sans téléphone, ces minutes attendent. Sur iPhone, les appels d’urgence restent possibles : il maintient le bouton latéral et un bouton de volume, puis fait glisser SOS.",
     "bypass": "Mon enfant peut-il désactiver Pluto ?",
-    "bypassText": "Votre code PIN verrouille la partie pour les parents sur l’iPhone de votre enfant et, tant que votre autorisation est active, iOS ne le laisse pas supprimer Pluto. Si un autre clavier apparaît, la plupart des apps se bloquent jusqu’à ce que votre enfant le supprime. Vous pouvez désactiver cette règle. Aucune app ne peut empêcher totalement de contourner les règles."
+    "bypassText": "Votre code PIN verrouille la partie pour les parents sur l’iPhone de votre enfant. La suppression des apps est aussi bloquée. Si vous l’autorisez pendant 5 minutes, Pluto peut aussi être supprimé. Si un autre clavier apparaît, la plupart des apps se bloquent jusqu’à ce que votre enfant le supprime. Vous pouvez désactiver cette règle. Aucune app ne peut empêcher totalement de contourner les règles."
   }
 }
